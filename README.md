@@ -40,10 +40,7 @@ Banks face significant risks when issuing loans due to potential defaults. This 
 
 ## 📂 Repository Contents
 
-* `data/` → sample dataset (if available)
-* `sql/` → SQL scripts for queries & KPIs
-* `reports/` → full project report
-* `visuals/` → screenshots of dashboards
+*All the files used in this project and the full report are attached as additional files. Feel free to check them out
 
 ## 🚀 Conclusion
 
